@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/__init__.py
+src/main.py
+src/mock_data.py
+src/models.py
+src/weather_api_service.egg-info/PKG-INFO
+src/weather_api_service.egg-info/SOURCES.txt
+src/weather_api_service.egg-info/dependency_links.txt
+src/weather_api_service.egg-info/requires.txt
+src/weather_api_service.egg-info/top_level.txt
+tests/test_api.py
+tests/test_placeholder.py
